@@ -1,8 +1,8 @@
 # One Sentence, One Unpopular Truth
 
 [![make.fun](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e.svg)](https://make.fun/competitions/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
-[![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/rank.svg?owner=Saripudin7&repo=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)](https://make.fun/competitions/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
-[![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/reward.svg?owner=Saripudin7&repo=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)](https://make.fun/competitions/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+[![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/Saripudin7/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/rank.svg)](https://make.fun/competitions/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
+[![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/Saripudin7/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/reward.svg)](https://make.fun/competitions/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
 Entry for the [make.fun](https://make.fun) competition
 **One Sentence, One Unpopular Truth** (`u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e`).
